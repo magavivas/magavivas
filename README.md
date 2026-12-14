@@ -1,6 +1,6 @@
 # Hola, soy Magali Vivas Garay 👋
 
-**Analista de Sistemas** (UTN FRC) y estudiante de **Ingeniería en Sistemas de Información**, cursando 4.º año.
+**Estudiante de **Ingeniería en Sistemas de Información**, cursando 4.º año.
 Desarrollo backend y full stack con **TypeScript, NestJS, React y PostgreSQL**, y me gusta la parte de análisis:
 historias de usuario, prototipos, contratos de API y decisiones de arquitectura.
 
